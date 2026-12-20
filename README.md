@@ -19,7 +19,7 @@
 
 I am a QA and New Product Development professional from Alwar, Rajasthan. At **Noise**, I tested smartwatches, other products, and companion-app builds from scratch, discussed fixes with vendors and the app team, and checked whether releases were ready for users.
 
-I also have operations and MIS experience, so I understand clean data, clear dashboards, follow-ups, and reporting. I am looking for **QA, Manual Tester, Product Management, New Product Development (NPD), or Software Development opportunities**, preferably in **Gurugram or Jaipur**. My MCA, Java internship, Employee Management System project, and the working projects below are my development base — I am actively building on it.
+I also have operations and MIS experience, so I understand clean data, clear dashboards, follow-ups, and reporting. I am looking for **QA, Manual Tester, Product Management, New Product Development (NPD), or Software Development opportunities**. My MCA, Java internship, Employee Management System project, and the working projects below are my development base — I am actively building on it.
 
 > Simple si baat hai — product user ke haath me jaane se pehle, main use achhe se tod-marod kar test karna pasand karta hoon, taaki user ko problem na mile.
 
