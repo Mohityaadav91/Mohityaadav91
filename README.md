@@ -4,7 +4,6 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohit-kumar-564ab2257)
 ![Alwar, Rajasthan](https://img.shields.io/badge/Alwar%2C_Rajasthan-F97316?style=for-the-badge&logo=googlemaps&logoColor=white)
-![Open to QA, NPD and development roles](https://img.shields.io/badge/Open_to-QA_%2F_NPD_%2F_Development-22C55E?style=for-the-badge)
 
 **I test products from scratch, report bugs clearly, and build web tools and games with HTML, CSS, JavaScript, Java, and Spring Boot.**
 
