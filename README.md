@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=170&color=0:2563EB,55:7C3AED,100:DB2777&text=Hi%2C%20I%27m%20Mohit%20Kumar&fontSize=42&fontColor=ffffff&fontAlignY=36&desc=QA%20%7C%20Manual%20Testing%20%7C%20Software%20Development&descAlignY=58&descSize=17&animation=fadeIn" alt="Hi, I'm Mohit Kumar — QA, Manual Testing and Software Development" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=170&color=0:2563EB,55:7C3AED,100:DB2777&text=Hi%2C%20I%27m%20Mohit%20Kumar&fontSize=42&fontColor=ffffff&fontAlignY=36&desc=QA%20%7C%20Manual%20Tester%20%7C%20Product%20Management%20%7C%20NPD%20%7C%20Software%20Development&descAlignY=58&descSize=17&animation=fadeIn" alt="Hi, I'm Mohit Kumar — QA, Manual Tester, Product Management, NPD and Software Development" width="100%"/>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohit-kumar-564ab2257)
 ![Alwar, Rajasthan](https://img.shields.io/badge/Alwar%2C_Rajasthan-F97316?style=for-the-badge&logo=googlemaps&logoColor=white)
@@ -8,10 +8,11 @@
 
 **I test products from scratch, report bugs clearly, and build web tools and games with HTML, CSS, JavaScript, Java, and Spring Boot.**
 
-![Software Development](https://img.shields.io/badge/Software_Development-2563EB?style=flat-square)
-![Frontend Development](https://img.shields.io/badge/Frontend_Development-7C3AED?style=flat-square)
-![Web Development](https://img.shields.io/badge/Web_Development-DB2777?style=flat-square)
-![Full Stack Development](https://img.shields.io/badge/Full_Stack_Development-F97316?style=flat-square)
+![QA](https://img.shields.io/badge/QA-2563EB?style=flat-square)
+![Manual Tester](https://img.shields.io/badge/Manual_Tester-7C3AED?style=flat-square)
+![Product Management](https://img.shields.io/badge/Product_Management-DB2777?style=flat-square)
+![New Product Development](https://img.shields.io/badge/New_Product_Development-F97316?style=flat-square)
+![Software Development](https://img.shields.io/badge/Software_Development-22C55E?style=flat-square)
 
 </div>
 
@@ -19,7 +20,7 @@
 
 I am a QA and New Product Development professional from Alwar, Rajasthan. At **Noise**, I tested smartwatches, other products, and companion-app builds from scratch, discussed fixes with vendors and the app team, and checked whether releases were ready for users.
 
-I also have operations and MIS experience, so I understand clean data, clear dashboards, follow-ups, and reporting. I am looking for **QA, Manual Testing, Product Development, NPD, Software Development, Frontend Development, Web Development, or Full Stack Development opportunities**, preferably in **Gurugram or Jaipur**. My MCA, Java internship, Employee Management System project, and the working projects below are my development base — I am actively building on it.
+I also have operations and MIS experience, so I understand clean data, clear dashboards, follow-ups, and reporting. I am looking for **QA, Manual Tester, Product Management, New Product Development (NPD), or Software Development opportunities**, preferably in **Gurugram or Jaipur**. My MCA, Java internship, Employee Management System project, and the working projects below are my development base — I am actively building on it.
 
 > Simple si baat hai — product user ke haath me jaane se pehle, main use achhe se tod-marod kar test karna pasand karta hoon, taaki user ko problem na mile.
 
@@ -55,7 +56,7 @@ A colorful tower-conquest browser game with enemy AI. It started as a Python gam
 
 **Tools:** JIRA · Asana · TestRail · Advanced Excel · Google Sheets
 
-**Software / Web Development:** Software Development · Frontend Development · Web Development · Full Stack Development · HTML · CSS · JavaScript · Java · Spring Boot · Thymeleaf · Bootstrap · MySQL · Git · GitHub
+**Software Development:** HTML · CSS · JavaScript · Java · Spring Boot · Thymeleaf · Bootstrap · MySQL · Git · GitHub
 
 <div align="center">
 
@@ -102,7 +103,7 @@ Development support and requirement-to-feature workflow exposure.
 
 ---
 
-If you are hiring for QA, manual testing, product development, NPD, software development, frontend development, web development, or full stack development, connect with me on [LinkedIn](https://www.linkedin.com/in/mohit-kumar-564ab2257).
+If you are hiring for QA, manual testing, product management, new product development, or software development, connect with me on [LinkedIn](https://www.linkedin.com/in/mohit-kumar-564ab2257).
 
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&height=80&color=0:DB2777,55:7C3AED,100:2563EB&section=footer" alt="" width="100%"/>
